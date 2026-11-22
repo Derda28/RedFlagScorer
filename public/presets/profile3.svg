@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <rect width="400" height="600" fill="#0E1015" />
+  <!-- Snap Header -->
+  <rect width="400" height="50" fill="#FFFC00" />
+  <text x="200" y="32" fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">👻 SNAP PROFILE</text>
+
+  <!-- Bitmoji / Avatar -->
+  <circle cx="200" cy="115" r="45" fill="#1E232F" stroke="#FFFC00" stroke-width="2" />
+  <text x="200" y="125" fill="#FFFFFF" font-family="sans-serif" font-size="32" text-anchor="middle">🦅</text>
+
+  <!-- User Details -->
+  <text x="200" y="185" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Maximilian | Mindset 📈</text>
+  <text x="200" y="205" fill="#FFFC00" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">🔥 Snapscore: 1.240.850 • Skorpion ♏️</text>
+
+  <!-- Bio Quote -->
+  <rect x="30" y="225" width="340" height="65" rx="12" fill="#181D26" stroke="#2B3242" />
+  <text x="45" y="250" fill="#FFFFFF" font-family="sans-serif" font-size="11">"Schlaf ist was für Schwache. 04:00 Uhr Aufstehen."</text>
+  <text x="45" y="270" fill="#FF4B4B" font-family="sans-serif" font-size="11">Trading, Crypto, Hustle. Keine Zeit für Spielchen 🚫</text>
+
+  <!-- Photo Box -->
+  <rect x="30" y="305" width="340" height="90" rx="12" fill="#141820" />
+  <text x="200" y="345" fill="#8892B0" font-family="sans-serif" font-size="12" text-anchor="middle">🕶️ Sonnenbrille im Innenraum + Trading-Chart</text>
+  <text x="200" y="368" fill="#525F7A" font-family="sans-serif" font-size="10" text-anchor="middle">Zuletzt aktiv vor 2 Minuten ("Streaks 🔥")</text>
+
+  <!-- Analysis Box -->
+  <rect x="20" y="415" width="360" height="160" rx="16" fill="#1C1014" stroke="#FF4B4B" stroke-width="1.5" stroke-dasharray="4" />
+  <text x="40" y="445" fill="#FF4B4B" font-family="sans-serif" font-size="14" font-weight="bold">📉 CRINGE &amp; AURA ROAST:</text>
+  <text x="40" y="475" fill="#E2E8F0" font-family="sans-serif" font-size="12">• Snapscore > 1.2 Mio: Professioneller Streaks-Pfleger</text>
+  <text x="40" y="505" fill="#E2E8F0" font-family="sans-serif" font-size="12">• Ungefragte Sprachmemos über 'Mindset' ab Tag 2</text>
+  <text x="40" y="535" fill="#E2E8F0" font-family="sans-serif" font-size="12">• Aura: -4.800 (Katastrophal) | Archetyp: Krypto-Prediger</text>
+</svg>

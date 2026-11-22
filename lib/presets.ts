@@ -1,0 +1,540 @@
+import { PresetChat, PresetProfile } from "@/types";
+
+export const PRESET_CHATS: PresetChat[] = [
+  {
+    id: "haha-ja",
+    title: "Der 6-Stunden 'haha ja' Typ",
+    tag: "Ghosting & Dry-Texting",
+    platform: "WhatsApp",
+    previewImage: "/presets/chat1.svg",
+    mockResult: {
+      redFlagScore: 92,
+      delusionScore: 88,
+      statusLabel: "Sahara-Trockenheit Stufe 4",
+      vibeTag: "Pure emotionale Sparflamme",
+      redFlagComment: "Hier brennt nicht nur eine Flagge, sondern das gesamte Haus.",
+      delusionComment: "Du hoffst auf ein Happy End mit einer Wand.",
+      verdictTitle: "Diagnose: Totale Einbahnstraße",
+      verdict:
+        "Du schreibst einen zweistrophigen Aufsatz mit offenen Fragen, und er droppt nach 6 Stunden und 42 Minuten ein trockenes 'haha ja safe'. Er tippt diese Antwort vermutlich mit einer Hand, während er auf TikTok swiped und deine Existenz vergessen hat.",
+      redFlags: [
+        "Antwortverzögerung von 6+ Stunden ohne jegliche Erklärung ('war im Stress bro')",
+        "Absolutes Null-Investment: Kein einziges 'Und du?', pure emotionale Wüste",
+        "Schreibt 'haha' ohne auch nur einen Mundwinkel zu bewegen",
+      ],
+      greenFlags: [
+        "Hat dich technisch gesehen noch nicht blockiert (aber nur aus Faulheit)",
+      ],
+      advice: "Leg das Handy weg und antworte ihm erst 2029 mit einem 'k'.",
+      metrics: {
+        effortUserPercent: 91,
+        effortPartnerPercent: 9,
+        avgResponseTimeUser: "45 Sekunden",
+        avgResponseTimePartner: "6 Std. 42 Min.",
+        balanceComment: "Du investierst wie in einen Bausparvertrag, er zahlt in Centstücken.",
+      },
+      secretDynamics: {
+        otherRelationshipProbability: 82,
+        otherRelationshipClues: [
+          "Verdächtige Antwortzeiten ausschließlich zu Bürozeiten",
+          "Komplette Funkstille an Wochenendabenden",
+          "Kein Social-Media-Austausch erlaubt",
+        ],
+        rosterProbability: 89,
+        rosterClues: [
+          "Unpersönliche Standard-Einzeiler ('haha ja')",
+          "Nennt dich nie beim Vornamen",
+          "Verwechselt scheinbar Details über deine Hobbys",
+        ],
+        verdict: "Extrem hohe Wahrscheinlichkeit für ein aktives Roster. Du bist Slot #4 in seiner Notizen-App.",
+      },
+      astroAnalysis: {
+        userSign: "Krebs ♋",
+        partnerSign: "Zwillinge ♊",
+        compatibilityScore: 28,
+        cosmicVerdict: "Krebs sucht emotionale Tiefe im Ozean, Zwillinge surft auf der seichten Schaumkrone weiter.",
+        elementClash: "Wasser trifft Luft: Der Krebs kocht vor Sorge, die Zwillinge sind längst weggeflogen.",
+      },
+      characterAnalysis: {
+        user: {
+          nameOrRole: "Du",
+          archetype: "Der unermüdliche Konversations-Retter",
+          attachmentStyle: "Ängstlich (Anxious)",
+          communicationStyle: "Überkompensiert einseitiges Schweigen mit noch längeren Fragen und Emojis.",
+          traits: [
+            "Investiert emotional sofort 100%, bevor die andere Person überhaupt Interesse signalisiert",
+            "Entschuldigt sich innerlich für das Nachfragen",
+          ],
+          hiddenIntent: "Sucht dringend nach Bestätigung und Validierung des eigenen Werts.",
+        },
+        partner: {
+          nameOrRole: "Er",
+          archetype: "Der emotionale Minimalist / Ghoster",
+          attachmentStyle: "Vermeidend (Avoidant)",
+          communicationStyle: "Einsilbige Ein-Wort-Antworten ('safe', 'haha ja') als Schutzschild vor echter Verbindung.",
+          traits: [
+            "Liest Nachrichten sofort, antwortet aber erst Stunden später",
+            "Null Initiative für Folgefragen oder echte Treffen",
+          ],
+          hiddenIntent: "Hält dich auf Sparflamme warm, um bei Langeweile ein Backup-Ego-Boost zu haben.",
+        },
+      },
+      modelAccuracy: 94,
+      clownMeter: {
+        score: 88,
+        label: "Vollzeit Zirkus-Clown 🤡",
+        stage: "Manege frei für Delusion",
+        roast: "Wer nach 6 Stunden und 42 Minuten für ein 'haha ja' noch überlegt, ob er schüchtern ist, hat die rote Nase bereits aufgesetzt.",
+        clownMoment: "Fragt nach 6 Stunden Ghosting: 'Warst du im Stress? ❤️'",
+      },
+      psychometer: {
+        stabilityScore: 22,
+        statusLabel: "Emotionale Vermeidung & toxische Gleichgültigkeit",
+        dominantTrait: {
+          traitName: "Emotionale Kälte & Stonewalling",
+          evaluation: "Ungesund & Toxisch",
+          isHealthy: false,
+          reasoningAssessment: "Keine nachvollziehbare Begründung – reine Taktik, um unnahbar zu wirken und die Kontrolle zu behalten.",
+          verdict: "Extrem ungesundes Verhalten: Verweigert jede echte Kommunikation, hält aber gerade genug Kontakt, um die Bindung nicht abreißen zu lassen.",
+          chatEvidence: "Antwortet erst nach knapp 7 Stunden mit 'haha ja safe' auf eine persönliche Frage.",
+        },
+        psychologicalDiagnosis: "Klassisches ungesund-vermeidendes Bindungsmuster mit manipulativem Breadcrumbing.",
+      },
+      gaslightingDetector: {
+        manipulationScore: 78,
+        statusLabel: "Subtiles Stonewalling & Realitätsverzerrung ⚠️",
+        realityDistortionLevel: "Stufe 3: Kälte als Normalzustand verkaufen",
+        detectedTactics: [
+          {
+            tacticName: "Stonewalling / Emotionales Aushungern",
+            severity: "Alarmierend",
+            quote: "6 Std. 42 Min. Verzögerung gefolgt von 'haha ja safe'",
+            explanation:
+              "Entzieht absichtlich emotionale Wärme, um dich verunsichert und in ständiger Erwartungshaltung zu halten.",
+          },
+          {
+            tacticName: "Bagatellisierung (Minimizing)",
+            severity: "Mittel",
+            quote: "'war im Stress bro'",
+            explanation:
+              "Tut so, als wären 7 Stunden Funkstille völlig normal und deine Nachfragen unangebrachtes Drama.",
+          },
+        ],
+        gaslightingProof: {
+          whatTheyClaim: "Dass er 'einfach viel um die Ohren hat' und du zu ungeduldig bist.",
+          theObjectiveTruth: "Er ist online und aktiv, wählt aber gezielt minimale Reaktionen.",
+        },
+        defenseAdvice: "Hör auf nachzuhaken. Spiegle seine Reaktionszeit exakt und investiere keine emotionale Energie mehr.",
+      },
+      futureForecast: {
+        relationshipSurvivalRate: 9,
+        outcomeHeadline: "Vorhersehbares Ghosting im Anflug 📉",
+        timeline: [
+          {
+            timeframe: "In 2 Wochen",
+            prediction: "Die Antwortzeiten klettern von 6 Stunden auf 48 Stunden. Es folgt ein liebloses 'war krank'.",
+            likelihood: 91,
+            dangerLevel: "Riskant",
+          },
+          {
+            timeframe: "In 1 Monat",
+            prediction: "Vollständiger Kontaktabbruch. Deine letzte Nachricht bleibt ungelesen mit zwei grauen Haken.",
+            likelihood: 84,
+            dangerLevel: "Kritisch",
+          },
+          {
+            timeframe: "In 4 Monaten",
+            prediction: "Er liked um 03:00 Uhr nachts grundlos eine alte Story von dir, um zu sehen, ob du noch erreichbar bist.",
+            likelihood: 76,
+            dangerLevel: "Riskant",
+          },
+        ],
+        bestCaseScenario: "Du brichst das Gespräch jetzt ab und behältst deine Selbstachtung.",
+        worstCaseScenario: "Du schreibst weitere Romane und wartest wochenlang auf ein einsilbiges 'safe'.",
+        breakingPointTrigger: "Wenn du ihn fragst: 'Wann sehen wir uns eigentlich mal wieder?'",
+        exitStrategy: "Lösche den Chat. Wer nach 6 Stunden nur 'haha ja' tippt, hat keinen Platz in deiner Zukunft.",
+      },
+    },
+  },
+  {
+    id: "situationship-queen",
+    title: "Die 'Ich will grade nix Festes' Queen",
+    tag: "Mixed Signals & Breadcrumbing",
+    platform: "Instagram",
+    previewImage: "/presets/chat2.svg",
+    mockResult: {
+      redFlagScore: 84,
+      delusionScore: 79,
+      statusLabel: "Situationship-Schleudertrauma",
+      vibeTag: "Dopamin-Spendendienst",
+      redFlagComment: "Klassisches Breadcrumbing: Gerade genug Aufmerksamkeit, damit du nicht abspringst.",
+      delusionComment: "Du verwechselst nächtliche Langeweile mit echter Zuneigung.",
+      verdictTitle: "Befund: Ego-Fütterung im Spätprogramm",
+      verdict:
+        "Sie schickt dir um 01:23 Uhr ein Spiegel-Selfie mit 'vermiss dich irgendwie', antwortet dann aber den ganzen nächsten Tag nicht mehr. Du bist nicht in einer Kennenlernphase, du bist ihr persönlicher Dopamin-Spendensammler.",
+      redFlags: [
+        "Reagiert ausschließlich nachts auf deine Stories ('👀🔥')",
+        "Weicht konkreten Treff-Vorschlägen gekonnt aus ('Mal schauen wie stressig die Woche wird')",
+        "Breadcrumbing aus dem Lehrbuch: Genug Aufmerksamkeit, damit du nicht abspringst",
+      ],
+      greenFlags: [
+        "Ihr Musikgeschmack in den geteilten Spotify-Tracks ist objektiv ganz okay",
+      ],
+      advice: "Antworte ihr nachts einfach mal mit einem Daumen nach oben und schau zu, wie ihr Ego crasht.",
+      metrics: {
+        effortUserPercent: 74,
+        effortPartnerPercent: 26,
+        avgResponseTimeUser: "2 Minuten",
+        avgResponseTimePartner: "14 Stunden tagsüber",
+        balanceComment: "Nachts 1-Minute-Verbindung, tagsüber arktische Funkstille.",
+      },
+      secretDynamics: {
+        otherRelationshipProbability: 68,
+        otherRelationshipClues: [
+          "Schreibt nur nachts zwischen 00:30 und 02:00 Uhr",
+          "Tagsüber komplett unerreichbar",
+        ],
+        rosterProbability: 92,
+        rosterClues: [
+          "Schickt identische Stories an mehrere Personen",
+          "Hält 3-4 Situationships gleichzeitig am Kochen",
+        ],
+        verdict: "Klassisches Roster-Management. Sie füttert ihr Ego durch mehrere parallele Chats.",
+      },
+      astroAnalysis: {
+        userSign: "Stier ♉",
+        partnerSign: "Skorpion ♏",
+        compatibilityScore: 45,
+        cosmicVerdict: "Stier will Sicherheit auf der Couch, Skorpion will Mystery und Machtspielchen um Mitternacht.",
+        elementClash: "Erde trifft Wasser: Erst Schlammschlacht, dann Verwirrung.",
+      },
+      characterAnalysis: {
+        user: {
+          nameOrRole: "Du",
+          archetype: "Der hoffnungsvolle Situationship-Gefangene",
+          attachmentStyle: "Ängstlich (Anxious)",
+          communicationStyle: "Ständige Verfügbarkeit und sofortiges Reagieren auf nächtliche Brotkrumen.",
+          traits: [
+            "Interpretiert jedes kleinste Emoji als Beweis für verdeckte Liebe",
+            "Traut sich nicht, klare Grenzen oder Beziehungsfragen zu stellen",
+          ],
+          hiddenIntent: "Hofft, durch Geduld und Verständnis die Person zur Verbindlichkeit zu bekehren.",
+        },
+        partner: {
+          nameOrRole: "Sie",
+          archetype: "Die Breadcrumbing-Regisseurin",
+          attachmentStyle: "Vermeidend (Avoidant)",
+          communicationStyle: "Zyklisches Wechselbad aus Heiß (nachts) und Kalt (tagsüber).",
+          traits: [
+            "Braucht ständige Bewunderung ohne jede Gegenleistung",
+            "Macht vage Andeutungen, die nie in feste Pläne münden",
+          ],
+          hiddenIntent: "Maximale Aufmerksamkeit bei minimaler Verpflichtung.",
+        },
+      },
+      modelAccuracy: 91,
+      clownMeter: {
+        score: 79,
+        label: "Zirkus-Azubi Stufe 3 🎪",
+        stage: "Nächtliche Dopamin-Manege",
+        roast: "Du analysierst ihre 01:23 Uhr Story-Antwort wie eine geheime Liebesbotschaft.",
+        clownMoment: "Glaubt, dass 'vermiss dich irgendwie' um 01:30 Uhr echtes Beziehungsinteresse bedeutet.",
+      },
+      psychometer: {
+        stabilityScore: 35,
+        statusLabel: "Narzisstische Bestätigungssuche & gemischte Signale",
+        dominantTrait: {
+          traitName: "Manipulative Bestätigungssucht & Eifersuchts-Trigger",
+          evaluation: "Ungesund & Toxisch",
+          isHealthy: false,
+          reasoningAssessment: "Reines Warmhalten. Will bewundert werden, ohne Verantwortung zu übernehmen.",
+          verdict: "Ungesunde Dynamik: Nutzt das emotionale Investment des Gegenübers als reinen Dopamin-Spender.",
+          chatEvidence: "Reagiert nachts impulsiv, ignoriert aber konkrete Treffen am Tag.",
+        },
+        psychologicalDiagnosis: "Bindungsangst kombiniert mit zyklischer Bestätigungssuche und Heiß-Kalt-Dynamik.",
+      },
+      gaslightingDetector: {
+        manipulationScore: 86,
+        statusLabel: "Akutes Breadcrumbing & Schuldumkehr ⚠️",
+        realityDistortionLevel: "Stufe 4: Nächtliche Intimität vs. tägliche Amnesie",
+        detectedTactics: [
+          {
+            tacticName: "Intermittierende Verstärkung (Heiß-Kalt)",
+            severity: "Alarmierend",
+            quote: "'vermiss dich irgendwie' um 01:23 Uhr",
+            explanation:
+              "Erzeugt durch unberechenbare Zuneigung einen Dopamin-Abhängigkeitseffekt, lässt dich tagsüber aber fallen.",
+          },
+          {
+            tacticName: "DARVO / Schuldumkehr",
+            severity: "Mittel",
+            quote: "'Mal schauen wie stressig die Woche wird'",
+            explanation:
+              "Macht dich zum Problem, wenn du Klarheit suchst, indem sie Beschäftigung als Vorwand nutzt.",
+          },
+        ],
+        gaslightingProof: {
+          whatTheyClaim: "Dass sie tiefgründige Gefühle hat, aber gerade 'einfach den Kopf voll hat'.",
+          theObjectiveTruth: "Sie nutzt dich gezielt als nächtlichen Egopush und entzieht sich jeder Verantwortung.",
+        },
+        defenseAdvice: "Keine nächtlichen Reaktionen mehr. Wer tagsüber keine Zeit hat, hat nachts keine Priorität verdient.",
+      },
+      futureForecast: {
+        relationshipSurvivalRate: 15,
+        outcomeHeadline: "Endlose Situationship-Schleife bis zum Burnout 🌀",
+        timeline: [
+          {
+            timeframe: "In 2 Wochen",
+            prediction: "Ein weiteres spontanes Treffen um Mitternacht mit viel Intimität, gefolgt von 4 Tagen Funkstille.",
+            likelihood: 86,
+            dangerLevel: "Riskant",
+          },
+          {
+            timeframe: "In 2 Monaten",
+            prediction: "Du fragst nach Verbindlichkeit und bekommst: 'Ich mag dich echt, aber ich kann dir grade nicht geben, was du suchst.'",
+            likelihood: 82,
+            dangerLevel: "Kritisch",
+          },
+          {
+            timeframe: "In 6 Monaten",
+            prediction: "Sie postet plötzlich einen Hard-Launch mit einem neuen Freund auf Instagram, während sie dir noch vor 3 Tagen ein Herz geschickt hat.",
+            likelihood: 74,
+            dangerLevel: "Kritisch",
+          },
+        ],
+        bestCaseScenario: "Du verlangst heute Tageslicht-Dates oder sagst freundlich 'Nein danke'.",
+        worstCaseScenario: "Monatelanges Warten am Handy, bis dein Selbstwertgefühl auf dem Nullpunkt ist.",
+        breakingPointTrigger: "Wenn du sagst: 'Ich möchte dich gerne am Wochenende tagsüber deinen Freunden vorstellen.'",
+        exitStrategy: "Verweigere die Nacht-Dates. Wer dich will, plant tagsüber Zeit für dich ein.",
+      },
+    },
+  },
+  {
+    id: "green-flag-rare",
+    title: "Das seltene Green-Flag Wunder",
+    tag: "Gesunde Dynamik",
+    platform: "iMessage",
+    previewImage: "/presets/chat3.svg",
+    mockResult: {
+      redFlagScore: 12,
+      delusionScore: 10,
+      statusLabel: "Green-Flag Oase",
+      vibeTag: "Organische Verbindung",
+      redFlagComment: "Fast schon verdächtig gesund für das aktuelle Dating-Zeitalter.",
+      delusionComment: "Keine Delusion in Sicht – hier herrscht gesunder Menschenverstand.",
+      verdictTitle: "Diagnose: Seltene Beziehungsreife",
+      verdict:
+        "Warte kurz... echte Gegenfragen? Gegenseitiges Interesse? Kein 4-Stunden-Mindgame-Warten vor dem Antworten? Hier gibt es tatsächlich emotionale Reife. Lösch Tinder, du hast den Endgegner besiegt.",
+      redFlags: [
+        "Benutzt vielleicht ein bisschen zu viele Herz-Emojis für Tag 3",
+        "Wirkt fast zu normal für 2026 (könnte FBI-Undercover sein)",
+      ],
+      greenFlags: [
+        "Gleiche Nachrichtenlänge und gegenseitige Rückfragen",
+        "Schlägt konkrete Pläne mit Tag und Uhrzeit vor",
+        "Entschuldigt sich sofort, wenn eine Antwort mal länger dauerte",
+      ],
+      advice: "Versau es jetzt bloß nicht durch panisches Overthinking. Genieß es einfach.",
+      metrics: {
+        effortUserPercent: 52,
+        effortPartnerPercent: 48,
+        avgResponseTimeUser: "8 Minuten",
+        avgResponseTimePartner: "12 Minuten",
+        balanceComment: "Perfektes 50/50-Investment ohne Psycho-Spielchen.",
+      },
+      secretDynamics: {
+        otherRelationshipProbability: 5,
+        otherRelationshipClues: [
+          "Transparente, konstante Erreichbarkeit",
+          "Teilt offen Alltag und Treffen mit Freunden",
+        ],
+        rosterProbability: 8,
+        rosterClues: [
+          "Bezieht sich detailliert auf Insider-Themen",
+          "Voller Fokus auf dieses Gespräch",
+        ],
+        verdict: "Keine Anzeichen für ein Roster oder Heimlichkeiten. Exklusiver Fokus.",
+      },
+      astroAnalysis: {
+        userSign: "Jungfrau ♍",
+        partnerSign: "Steinbock ♑",
+        compatibilityScore: 94,
+        cosmicVerdict: "Ein himmlisches Match. Beide lieben Struktur, Verlässlichkeit und ehrliche Kommunikation.",
+        elementClash: "Erde trifft Erde: Felsenfeste Stabilität und null unnötiges Drama.",
+      },
+      characterAnalysis: {
+        user: {
+          nameOrRole: "Du",
+          archetype: "Der reflektierte Beziehungs-Bereite",
+          attachmentStyle: "Sicher (Secure)",
+          communicationStyle: "Offen, authentisch und ohne manipulative Verzögerungstaktiken.",
+          traits: [
+            "Stellt ehrliche Fragen und hört aktiv zu",
+            "Keine Panik bei kurzen Antwortpausen",
+          ],
+          hiddenIntent: "Echtes Kennenlernen auf Augenhöhe.",
+        },
+        partner: {
+          nameOrRole: "Mia",
+          archetype: "Das emotional reife Einhorn",
+          attachmentStyle: "Sicher (Secure)",
+          communicationStyle: "Direkt, wertschätzend und verbindlich.",
+          traits: [
+            "Erinnert sich an Details vorheriger Gespräche",
+            "Macht konkrete Terminvorschläge statt Ausflüchte",
+          ],
+          hiddenIntent: "Sucht eine echte Verbindung ohne Spielchen.",
+        },
+      },
+      modelAccuracy: 98,
+      clownMeter: {
+        score: 8,
+        label: "Gesunder Menschenverstand 🧠",
+        stage: "100% geerdet & klar",
+        roast: "Null Clown-Potenzial. Hier herrscht pure, erfrischende Realität.",
+        clownMoment: "Keine Peinlichkeiten. Klare Pläne ohne Psycho-Spielchen.",
+      },
+      psychometer: {
+        stabilityScore: 92,
+        statusLabel: "Hohe emotionale Reife & Stabilität",
+        dominantTrait: {
+          traitName: "Offene Kommunikation & Kritikfähigkeit",
+          evaluation: "Gesund / Begründet",
+          isHealthy: true,
+          reasoningAssessment: "Kann eigene Gefühle und Termine transparent, ruhig und nachvollziehbar begründen.",
+          verdict: "Vorbildlich gesunde Psyche: Kein Gaslighting, kein Drama, sondern aufrichtige Wertschätzung und Verlässlichkeit.",
+          chatEvidence: "Schlägt feste Tage vor und entschuldigt sich respektvoll für Verspätungen.",
+        },
+        psychologicalDiagnosis: "Sicherer Bindungstyp mit hoher Selbstwirksamkeit und stabiler Affektregulation.",
+      },
+      gaslightingDetector: {
+        manipulationScore: 6,
+        statusLabel: "Manipulationsfrei & Transparent ✅",
+        realityDistortionLevel: "Stufe 0: Ehrliche & geerdete Kommunikation",
+        detectedTactics: [
+          {
+            tacticName: "Authentische Klärung",
+            severity: "Niedrig",
+            quote: "Schlägt feste Tage vor und entschuldigt sich respektvoll für Verspätungen.",
+            explanation:
+              "Übernimmt sofort Eigenverantwortung, statt Schuld auf andere abzuwälzen oder Ausreden zu erfinden.",
+          },
+        ],
+        gaslightingProof: {
+          whatTheyClaim: "Echtes Interesse an gemeinsamen Treffen und gegenseitigem Kennenlernen.",
+          theObjectiveTruth: "Worte und Taten stimmen 1:1 überein. Kein Anschein von Gaslighting.",
+        },
+        defenseAdvice: "Kein Schutzschild nötig. Diese Dynamik ist sicher und verdient Offenheit.",
+      },
+      futureForecast: {
+        relationshipSurvivalRate: 94,
+        outcomeHeadline: "Traumpaar-Potenzial & langfristige Stabilität 💍",
+        timeline: [
+          {
+            timeframe: "In 2 Wochen",
+            prediction: "Wunderbares persönliches Date mit echten Gesprächen bis spät in die Nacht.",
+            likelihood: 95,
+            dangerLevel: "Harmlos",
+          },
+          {
+            timeframe: "In 3 Monaten",
+            prediction: "Offizieller Beziehungsstatus ohne Zweifel oder Unsicherheiten.",
+            likelihood: 88,
+            dangerLevel: "Harmlos",
+          },
+          {
+            timeframe: "In 1 Jahr",
+            prediction: "Gemeinsamer Urlaub oder Zusammenziehen als harmonisches, krisenfestes Team.",
+            likelihood: 82,
+            dangerLevel: "Harmlos",
+          },
+        ],
+        bestCaseScenario: "Eine erfüllende Partnerschaft auf Augenhöhe mit gegenseitigem Respekt.",
+        worstCaseScenario: "Kleine Alltagskonflikte, die sich aber durch direkte Kommunikation sofort lösen lassen.",
+        breakingPointTrigger: "Kaum Gefahrenpotenzial – solange beide ehrlich und wertschätzend bleiben.",
+        exitStrategy: "Kein Exit nötig! Schütze diese Verbindung vor negativen Einflüssen von außen.",
+      },
+    },
+  },
+];
+
+export const PRESET_PROFILES: PresetProfile[] = [
+  {
+    id: "tiktok-gym-bro",
+    title: "Der 'Gym & Hustle' TikTok-Creator",
+    tag: "Gym-Bros & Ego-Spiegel",
+    platform: "TikTok",
+    previewImage: "/presets/profile1.svg",
+    mockResult: {
+      platform: "TikTok",
+      auraScore: -3400,
+      cringeLevel: 88,
+      riskLevel: "Toxisch",
+      archetype: "Der Gym-Tok Prediger / Spiegel-Selfie König",
+      bioRoast:
+        "Bio: 'Fitness & Mindset • Gym 6x/Woche • Suche jemanden, der mithalten kann'. Die Bio strahlt passive Aggressivität und Proteinpulver-Überdosis aus.",
+      ratioVerdict: "TikTok-Bio mit Insta-Handle @hustle_kevin zwecks Follower-Farming auf Sparflamme.",
+      photoAesthetic: "4x Spiegelselfies mit Blitz im McFit, 1x Gruppenfoto wo alle gleich aussehen, 1x geliehenes Auto-Lenkrad.",
+      redFlags: [
+        "Größe mit 'weil das ja wichtig ist'-Passiv-Aggressivität direkt im Profil",
+        "Instagram-Handle in der Bio, um echte Gespräche komplett zu umgehen",
+        "Kein einziges Bild, auf dem er lächelt (nur ernster Blick)",
+      ],
+      greenFlag: "Sein KFA liegt wahrscheinlich wirklich unter 12% (Disziplin vorhanden)",
+      bestOpener: "Sag ehrlich: Wie viele Minuten hast du vor dem Spiegel gebraucht, um den richtigen Blitz-Winkel fürs Gym-Pic zu finden? 📸",
+      dominantEnergy: "Hustle-Culture & Bindungsangst",
+    },
+  },
+  {
+    id: "insta-main-character",
+    title: "Die 'Main-Character' Instagram Influencerin",
+    tag: "Aura-Vampir & Story-Spam",
+    platform: "Instagram",
+    previewImage: "/presets/profile2.svg",
+    mockResult: {
+      platform: "Instagram",
+      auraScore: -1200,
+      cringeLevel: 72,
+      riskLevel: "Mittel",
+      archetype: "Main-Character-Syndrom / Dump-Queen",
+      bioRoast:
+        "Bio: 'creating my own sunshine ☕️🕊️✨ • based in BER/MUC • don’t dm just vibe'. Folgt 3.400 Accounts bei 850 Followern, postet täglich 'Photo Dumps' aus Matcha-Cafés.",
+      ratioVerdict: "850 Follower vs. 3.420 Following = Folgt jedem zurück in der Hoffnung auf einen viralen Durchbruch.",
+      photoAesthetic: "Ästhetisch verschwommene Bilder, 0.5x Weitwinkel von oben, Coffee-Cups und kein klar erkennbares Gesicht.",
+      redFlags: [
+        "'Don't DM'-Klausel in der Bio, beschwert sich aber bei Freundinnen, dass niemand schreibt",
+        "Folgt 4x mehr Leuten als ihr folgen (verzweifelte Following-Rallye)",
+        "Highlight-Stories mit kryptischen Songtexten zur Prime-Time",
+      ],
+      greenFlag: "Weiß garantiert, wo es in der Stadt die besten Zimtschnecken gibt",
+      bestOpener: "Bewerte bitte ganz ehrlich: Wie viele Test-Fotos entstehen bei dir durchschnittlich, bevor der Matcha-Latte endlich die Story erreicht? 🍵",
+      dominantEnergy: "Pinterest-Delusion & Story-Watching",
+    },
+  },
+  {
+    id: "crypto-pseudo-intellectual",
+    title: "Der 'Selfmade-Philosoph' Bumble/Snap",
+    tag: "Podcast-Zitate & Krypto",
+    platform: "Snapchat",
+    previewImage: "/presets/profile3.svg",
+    mockResult: {
+      platform: "Snapchat",
+      auraScore: -4800,
+      cringeLevel: 94,
+      riskLevel: "Toxisch",
+      archetype: "Der Schein-Intellektuelle / Podcast-Prediger",
+      bioRoast:
+        "Bio: 'Mindset ist alles. Hör auf zu schlafen wenn du hungrig nach Erfolg bist. 🦅📈' Schickt auf Snapchat schwarze Bilder mit 'streak' und postet Trading-Charts um 03:00 Uhr morgens.",
+      ratioVerdict: "Snapchat Score 1.200.000 (hat seit 2017 das echte Sonnenlicht nicht mehr gesehen).",
+      photoAesthetic: "Sonnenbrille im Innenraum, Anzug ohne Krawatte auf einer Rolltreppe, Screenshot von Krypto-Portfolio mit +4,20€.",
+      redFlags: [
+        "Ungefragte Sprachmemos über 'Finanzielle Freiheit' ab Tag 2",
+        "Snap-Score über 1 Million: Professioneller Streaks-Pfleger ohne Reallife",
+        "Nennt Frauen 'weibliche Energien' nach einem einzigen Joe Rogan Podcast",
+      ],
+      greenFlag: "Hat möglicherweise noch Restguthaben auf einer alten Bitcoin-Wallet",
+      bestOpener: "Bruder, wie viele Andrew-Tate-Reels muss man täglich schauen, um diesen Alpha-Blick auf der Rolltreppe hinzubekommen? 📈",
+      dominantEnergy: "Finanz-Tok & Ghosting-Garantie",
+    },
+  },
+];

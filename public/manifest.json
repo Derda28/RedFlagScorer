@@ -1,0 +1,32 @@
+{
+  "name": "RedFlag Radar",
+  "short_name": "RedFlag Radar",
+  "description": "All-in-One Gen-Z KI-Analyse für Chats und Social Media Profile",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0C",
+  "theme_color": "#0A0A0C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "share_target": {
+    "action": "/?shared=whatsapp",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "file",
+          "accept": ["text/plain", ".txt", "application/zip", ".zip"]
+        }
+      ]
+    }
+  }
+}

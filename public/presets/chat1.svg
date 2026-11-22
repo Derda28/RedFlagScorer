@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <rect width="400" height="600" fill="#0B141B" />
+  <!-- WhatsApp Header -->
+  <rect width="400" height="60" fill="#1F2C34" />
+  <circle cx="35" cy="30" r="18" fill="#374248" />
+  <text x="65" y="27" fill="#E9EDEF" font-family="sans-serif" font-size="14" font-weight="bold">Lukas (Situationship)</text>
+  <text x="65" y="42" fill="#8696A0" font-family="sans-serif" font-size="11">zuletzt online heute um 18:42</text>
+  
+  <!-- Date chip -->
+  <rect x="150" y="75" width="100" height="22" rx="6" fill="#182229" />
+  <text x="200" y="90" fill="#8696A0" font-family="sans-serif" font-size="10" text-anchor="middle">HEUTE</text>
+  
+  <!-- Outgoing message (You) long -->
+  <rect x="70" y="115" width="310" height="110" rx="10" fill="#005C4B" />
+  <text x="85" y="140" fill="#E9EDEF" font-family="sans-serif" font-size="13">Hey! Wie war dein Tag gestern noch?</text>
+  <text x="85" y="160" fill="#E9EDEF" font-family="sans-serif" font-size="13">Hast du Lust am Freitag die neue Bar</text>
+  <text x="85" y="180" fill="#E9EDEF" font-family="sans-serif" font-size="13">auszuprobieren von der du erzählt hast? ✨</text>
+  <text x="85" y="205" fill="#E9EDEF" font-family="sans-serif" font-size="12">Oder bist du schon verplant?</text>
+  <text x="355" y="215" fill="#8696A0" font-family="sans-serif" font-size="10">11:58 ✓✓</text>
+  
+  <!-- Time gap indicator -->
+  <text x="200" y="260" fill="#E23670" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">⏱ 6 STUNDEN &amp; 44 MINUTEN SPÄTER</text>
+  
+  <!-- Incoming message (Him) dry -->
+  <rect x="20" y="285" width="180" height="48" rx="10" fill="#202C33" />
+  <text x="35" y="312" fill="#E9EDEF" font-family="sans-serif" font-size="13">haha ja safe</text>
+  <text x="175" y="325" fill="#8696A0" font-family="sans-serif" font-size="10">18:42</text>
+  
+  <!-- Red Flag highlight box -->
+  <rect x="20" y="370" width="360" height="160" rx="14" fill="#24101A" stroke="#FF2E93" stroke-width="1.5" stroke-dasharray="4" />
+  <text x="40" y="405" fill="#FF4B4B" font-family="sans-serif" font-size="15" font-weight="bold">🚩 RADAR DETECTIONS:</text>
+  <text x="40" y="435" fill="#E9EDEF" font-family="sans-serif" font-size="13">• Antwortzeit: 6 Std. 44 Min.</text>
+  <text x="40" y="465" fill="#E9EDEF" font-family="sans-serif" font-size="13">• Wortanzahl: Du: 28 vs. Er: 3</text>
+  <text x="40" y="495" fill="#E9EDEF" font-family="sans-serif" font-size="13">• Gegenfragen: 0 (Null-Investment)</text>
+</svg>

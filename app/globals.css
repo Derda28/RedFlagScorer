@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0A0A0C;
+  --foreground: #F3F4F6;
+  --neon-pink: #FF2E93;
+  --neon-red: #FF4B4B;
+  --neon-cyan: #00F0FF;
+  --neon-green: #22C55E;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Background Gradients & Glows (sleek, subtle dark mode) */
+.bg-radial-glow {
+  background: 
+    radial-gradient(circle at 50% 0%, rgba(244, 63, 94, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 15% 25%, rgba(99, 102, 241, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 85% 65%, rgba(236, 72, 153, 0.06) 0%, transparent 45%),
+    #0B0B0F;
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  background: rgba(18, 18, 23, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-neon {
+  background: rgba(22, 18, 28, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 46, 147, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(255, 46, 147, 0.12);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Story 9:16 Card Container */
+.story-aspect {
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  max-width: 420px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0C;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF2E93;
+}
+
+/* Glow Text */
+.text-glow-pink {
+  text-shadow: 0 0 16px rgba(255, 46, 147, 0.65);
+}
+
+.text-glow-red {
+  text-shadow: 0 0 16px rgba(255, 75, 75, 0.65);
+}
+
+.text-glow-cyan {
+  text-shadow: 0 0 16px rgba(0, 240, 255, 0.65);
+}
+
+.text-glow-green {
+  text-shadow: 0 0 16px rgba(34, 197, 94, 0.65);
+}
